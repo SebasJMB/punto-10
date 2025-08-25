@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Pixel Gohan</title>
+    <style>
+        body {
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            background: white;
+        }
+        
+        .container {
+            width: 800px;
+            height: 500px;
+            overflow: hidden;
+            display: flex;
+            align-items: flex-end;
+            padding: 20 px;
+            justify-content: center;
+        }
+
+        .gohan {
+            width: 200px;
+            height: 500px;
+            background: url(gohanopag.png) repeat-x;
+            background-size: 800px 350px;
+            animation: gohan 1s steps(4) infinite;
+            transform-origin: bottom right;
+        }
+
+        @keyframes gohan {
+            from {
+                background-position: 0px;
+            }
+            to {
+                background-position: -4000px;
+            }
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <div class="gohan"></div>
+    </div>
+</body>
+</html>
